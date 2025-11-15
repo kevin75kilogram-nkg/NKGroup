@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vũ Đoàn Nam Khánh | Trang Trưng Bày</title>
+    <!-- Tải Tailwind CSS CDN để tạo giao diện responsive và đẹp mắt -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Sử dụng font Inter cho toàn bộ trang */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+            color: #333;
+        }
+        /* Class tùy chỉnh để làm video YouTube responsive (16:9) */
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            border-radius: 0.75rem; /* rounded-xl */
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-extrabold text-indigo-700 tracking-tight">
+                VŨ ĐOÀN NAM KHÁNH
+            </h1>
+            <nav class="space-x-4">
+                <a href="#images" class="text-gray-600 hover:text-indigo-700 font-medium transition duration-150 ease-in-out">Hình ảnh</a>
+                <a href="#videos" class="text-gray-600 hover:text-indigo-700 font-medium transition duration-150 ease-in-out">Video Demo</a>
+                <a href="#contact" class="text-gray-600 hover:text-indigo-700 font-medium transition duration-150 ease-in-out">Liên hệ</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+
+        <!-- Giới thiệu chung -->
+        <section id="intro" class="text-center mb-16 bg-white p-8 rounded-xl shadow-lg">
+            <h2 class="text-4xl font-bold text-gray-800 mb-4">Chúng Tôi Là Vũ Đoàn Nam Khánh</h2>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                Tự hào là một trong những vũ đoàn hàng đầu, chuyên cung cấp các màn trình diễn sôi động, ấn tượng và chuyên nghiệp cho các sự kiện lớn nhỏ. Hãy cùng xem các tác phẩm của chúng tôi!
+            </p>
+        </section>
+
+        <!-- Phần Hình ảnh (Images) -->
+        <section id="images" class="mb-16">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 border-b-2 border-indigo-500 pb-2">🖼️ Hình Ảnh Nổi Bật</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Placeholder 1: Bạn hãy thay thế bằng ảnh của nhóm mình -->
+                <div class="bg-gray-200 h-64 rounded-xl overflow-hidden shadow-lg transform hover:scale-[1.02] transition duration-300">
+                    <img src="https://placehold.co/600x400/93c5fd/ffffff?text=Anh+Dai+Dien+1"
+                         alt="Ảnh trình diễn 1"
+                         onerror="this.src='https://placehold.co/600x400/93c5fd/ffffff?text=Anh+Dai+Dien+1';"
+                         class="w-full h-full object-cover">
+                </div>
+                <!-- Placeholder 2 -->
+                <div class="bg-gray-200 h-64 rounded-xl overflow-hidden shadow-lg transform hover:scale-[1.02] transition duration-300">
+                    <img src="https://placehold.co/600x400/818cf8/ffffff?text=Anh+Dai+Dien+2"
+                         alt="Ảnh trình diễn 2"
+                         onerror="this.src='https://placehold.co/600x400/818cf8/ffffff?text=Anh+Dai+Dien+2';"
+                         class="w-full h-full object-cover">
+                </div>
+                <!-- Placeholder 3 -->
+                <div class="bg-gray-200 h-64 rounded-xl overflow-hidden shadow-lg transform hover:scale-[1.02] transition duration-300">
+                    <img src="https://placehold.co/600x400/a78bfa/ffffff?text=Anh+Dai+Dien+3"
+                         alt="Ảnh trình diễn 3"
+                         onerror="this.src='https://placehold.co/600x400/a78bfa/ffffff?text=Anh+Dai+Dien+3';"
+                         class="w-full h-full object-cover">
+                </div>
+            </div>
+        </section>
+
+        <!-- Phần Video Demo (YouTube Embed) -->
+        <section id="videos" class="mb-16">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 border-b-2 border-indigo-500 pb-2">🎬 Video Demo & Showcase</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Video 1: Thay thế dQw4w9WgXcQ bằng ID video YouTube của bạn -->
+                <div class="bg-white p-4 rounded-xl shadow-lg">
+                    <h3 class="text-xl font-semibold mb-3 text-indigo-600">Performance Số 1: Vũ điệu Latin</h3>
+                    <div class="video-container">
+                        <!-- Đảm bảo link YouTube có dạng: https://www.youtube.com/embed/ID_VIDEO_CUA_BAN?rel=0 -->
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ?rel=0"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Video 2: Thay thế ID video YouTube của bạn -->
+                <div class="bg-white p-4 rounded-xl shadow-lg">
+                    <h3 class="text-xl font-semibold mb-3 text-indigo-600">Performance Số 2: Hiện đại Pop</h3>
+                    <div class="video-container">
+                        <!-- Ví dụ ID video khác, bạn cần thay thế -->
+                        <iframe src="https://www.youtube.com/embed/e_K8tP0gTTE?rel=0"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Bạn có thể thêm nhiều video hơn ở đây -->
+            </div>
+        </section>
+
+        <!-- Liên hệ (Contact) -->
+        <section id="contact" class="text-center bg-indigo-700 text-white p-10 rounded-xl shadow-2xl">
+            <h2 class="text-3xl font-bold mb-4">📞 Liên Hệ Hợp Tác</h2>
+            <p class="text-xl mb-6">Bạn muốn Vũ Đoàn Nam Khánh tham gia sự kiện của bạn? Hãy liên hệ ngay!</p>
+            <p class="text-lg font-medium">
+                Email: <a href="mailto:vudoannamkhanh@email.com" class="underline hover:text-indigo-200">vudoannamkhanh@email.com</a>
+            </p>
+            <p class="text-lg font-medium">
+                SĐT: <span class="font-bold">0901 234 567</span>
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white text-center py-6 mt-12">
+        <p>&copy; 2025 Vũ Đoàn Nam Khánh. All rights reserved. | Thiết kế bởi: [Tên của bạn]</p>
+    </footer>
+
+</body>
+</html>
